@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 // The canonical production URL. This is a PLACEHOLDER — change it to the
 // real domain before deploying. It is used for canonical URLs, the sitemap,
 // Open Graph tags and structured data.
-const SITE_URL = 'https://www.arcfinity.in';
+const SITE_URL = 'https://arcfinity.in';
 
 // https://astro.build/config
 export default defineConfig({

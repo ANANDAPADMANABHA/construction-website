@@ -40,7 +40,7 @@ export const site = {
     'Arcfinity is a construction and design company in Thiruvananthapuram, Kerala — delivering full house construction, renovation, interiors and architectural design with engineering rigour and transparent communication.',
 
   // The canonical production URL. Keep in sync with astro.config.mjs `site`.
-  url: 'https://www.arcfinity.in', // PLACEHOLDER domain.
+  url: 'https://arcfinity.in',
 
   // ── Contact (ALL PLACEHOLDERS — replace before launch) ────────────────
   contact: {
