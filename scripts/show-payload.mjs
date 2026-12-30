@@ -24,7 +24,7 @@ const { default: handler } = await import('../netlify/functions/lead.mjs');
 // A sample form submission — note the Message text.
 const sample = {
   name: 'Priya Menon',
-  phone: '7306221165',
+  phone: '7994591165',
   email: 'priya@example.com',
   location: 'Neyyattinkara, Trivandrum',
   project_type: 'residential_construction',

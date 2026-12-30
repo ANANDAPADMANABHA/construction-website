@@ -13,7 +13,7 @@ import handler from '../netlify/functions/lead.mjs';
 
 const sample = {
   name: 'Website Local Test',
-  phone: '7306221165',
+  phone: '7994591165',
   email: 'test@example.com',
   location: 'Trivandrum',
   project_type: 'residential_construction',

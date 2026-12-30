@@ -45,10 +45,10 @@ export const site = {
   // ── Contact (ALL PLACEHOLDERS — replace before launch) ────────────────
   contact: {
     // Store phone in international format for tel: links and WhatsApp.
-    phoneDisplay: '+91 73062 21165',
-    phoneE164: '+917306221165', // used for tel: links
+    phoneDisplay: '+91 79945 91165',
+    phoneE164: '+917994591165', // used for tel: links
     // WhatsApp number in wa.me format (country code + number, no +, no spaces).
-    whatsapp: '917306221165',
+    whatsapp: '917994591165',
     email: 'hello@arcfinity.in', // PLACEHOLDER
     // Physical address / office. If the business is service-area only (no
     // storefront), leave streetAddress blank and rely on `serviceAreaOnly`.
