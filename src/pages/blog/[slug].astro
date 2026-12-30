@@ -43,7 +43,7 @@ const schema = [
 if (d.faqs.length) schema.push(faqSchema(d.faqs.map((f) => ({ q: f.q, a: f.a.replace(/<[^>]+>/g, '') }))));
 ---
 <BaseLayout
-  title={d.metaTitle ?? d.title}
+  title={d.metaTitle || d.title}
   description={d.description}
   path={`/blog/${entry.id}`}
   type="article"

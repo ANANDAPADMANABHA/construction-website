@@ -46,4 +46,4 @@ Recessed ceiling lights and wall lamps bring out the texture of the brick after 
 
 **Planning a house in Trivandrum?**
 
-Arcfinity can help with [3D elevation design\](/services/3d-elevation-design) and [house construction\](/services/house-construction). [Talk to our team\](/contact) about your plot, budget and ideas.
+Arcfinity can help with [3D elevation design](/services/3d-elevation-design) and [house construction](/services/house-construction). [Talk to our team](/contact) about your plot, budget and ideas.

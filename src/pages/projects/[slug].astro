@@ -36,7 +36,7 @@ const facts = [
 ];
 ---
 <BaseLayout
-  title={d.metaTitle ?? d.title}
+  title={d.metaTitle || d.title}
   description={d.description}
   path={`/projects/${entry.id}`}
   type="article"
