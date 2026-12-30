@@ -113,10 +113,22 @@ collections:
         widget: list
         required: false
         label_singular: "Image"
-        summary: "{{fields.alt}}"
-        hint: "Add render/photo images. The first image is used as the main/cover image. If left empty, a branded placeholder is shown."
+        summary: "{{fields.type}}  ·  {{fields.alt}}"
+        hint: "The first image is the main/cover image. The rest are grouped into sections on the page by their image type, so they can be added in any order. If left empty, a branded placeholder is shown."
         fields:
           - { label: "Image file", name: src, widget: image }
+          # Options must match src/config/imageTypes.ts.
+          - label: "Image type"
+            name: type
+            widget: select
+            hint: "Decides which section of the project page this image appears in."
+            options:
+              - "Finished exterior"
+              - "Finished interior"
+              - "Site progress"
+              - "3D exterior"
+              - "3D interior"
+              - "Floor plan"
           - { label: "Alt text", name: alt, widget: string, hint: "Describe the image for accessibility & SEO, e.g. 'Front 3D elevation of a modern villa in Trivandrum'." }
       - { label: "Feature on homepage?", name: featured, widget: boolean, default: false, hint: "Show this in the homepage 'Featured projects' grid." }
       - { label: "Sort order", name: order, widget: number, default: 99, value_type: int, required: false, hint: "Lower numbers appear first." }

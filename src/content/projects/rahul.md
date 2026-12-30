@@ -13,12 +13,16 @@ status: Ongoing
 completedDate: ''
 images:
   - src: /images/uploads/WhatsApp Image 2026-12-30 at 9.56.16 AM (1).jpeg
+    type: 3D exterior
     alt: Side view of a modern two-storey house with balcony in Thiruvananthapuram
   - src: /images/uploads/WhatsApp Image 2026-12-30 at 9.56.16 AM (2).jpeg
+    type: 3D exterior
     alt: Front gate, driveway and car porch of a modern house in Kerala
   - src: /images/uploads/WhatsApp Image 2026-12-30 at 9.56.16 AM.jpeg
+    type: 3D exterior
     alt: Front elevation of a two-storey house in Trivandrum with brick cladding, a framed window and warm evening lighting
   - src: /images/uploads/WhatsApp Image 2026-12-30 at 9.56.17 AM.jpeg
+    type: 3D exterior
     alt: Evening view of a contemporary Kerala home with warm exterior lighting
 featured: false
 order: 99

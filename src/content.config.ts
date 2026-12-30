@@ -38,7 +38,10 @@ const projects = defineCollection({
     seed: z.number().default(1),
     featured: z.boolean().default(false),
     // Real images can be added later; when absent a branded placeholder renders.
-    images: z.array(z.object({ src: z.string(), alt: z.string() })).default([]),
+    // `type` picks the section an image appears in (see src/config/imageTypes.ts).
+    images: z
+      .array(z.object({ src: z.string(), alt: z.string(), type: z.string().nullish() }))
+      .default([]),
     /** Set true for genuine projects; sample/demo entries are clearly flagged. */
     isSample: z.boolean().default(false),
     order: z.number().default(99),
