@@ -1,7 +1,7 @@
 ---
-title: Rahul
-metaTitle: ''
-description: A contemporary two-storey family home with white walls, brick-toned cladding and a landscaped front lawn.
+title: Contemporary Two-Storey House with Brick Accents
+metaTitle: Two-Storey House Design in Trivandrum
+description: A contemporary two-storey house design in Trivandrum with exposed-brick accents, a framed first-floor window, deep roof overhangs and warm exterior lighting.
 category: Residential
 location: Sreekaryam, Trivandrum, Kerala
 area: ''
@@ -17,7 +17,7 @@ images:
   - src: /images/uploads/WhatsApp Image 2026-12-30 at 9.56.16 AM (2).jpeg
     alt: Front gate, driveway and car porch of a modern house in Kerala
   - src: /images/uploads/WhatsApp Image 2026-12-30 at 9.56.16 AM.jpeg
-    alt: Front gate, driveway and car porch of a modern house in Kerala
+    alt: Front elevation of a two-storey house in Trivandrum with brick cladding, a framed window and warm evening lighting
   - src: /images/uploads/WhatsApp Image 2026-12-30 at 9.56.17 AM.jpeg
     alt: Evening view of a contemporary Kerala home with warm exterior lighting
 featured: false
@@ -26,20 +26,24 @@ isSample: false
 seed: 1
 ---
 
-This two-storey home is designed for modern family living, with a clean contemporary exterior and a layout planned around comfort, natural light and privacy.
+This two-storey house design in Trivandrum pairs clean contemporary lines with the warmth of brick and timber tones. The result is a compact, confident front elevation that suits its green, palm-lined setting.
 
-\## The design
+**The front elevation**
 
-The front elevation combines white walls with warm, brick-toned cladding, giving the house a modern character that still sits comfortably in its green surroundings. Balanced lines and a landscaped front lawn complete the look.
+The main feature is a rounded frame that projects around the first-floor window. Inside it, red brick cladding meets white grooved panels, drawing the eye without crowding the design. Beside it, a tall white wall and terracotta-toned panels balance the composition and add height.
 
-\## Planning the space
+**Designed with Kerala's climate in mind**
 
-Building over two floors makes good use of the plot. It lets shared family spaces and private rooms be kept separate, while leaving open space around the house for greenery, light and ventilation.
+Wide, flat roof overhangs help shade the walls and shelter them from heavy monsoon rain. A separate canopy covers the first-floor window, and another shelters the front entrance.
 
-\## Materials and finish
+**A welcoming entrance**
 
-The exterior palette is deliberately simple: light walls, textured cladding and natural planting. Together they give the home a warm, welcoming appearance without unnecessary ornament.
+Broad steps lead to a timber-finish front door, set beside a slim vertical window. A small brick-detailed pillar repeats the material used above and ties the two floors together.
 
-\## Planning a similar home?
+**Lighting and landscaping**
 
-Every plot and family is different. [Talk to our team\](/contact) about your site, your budget and the kind of home you have in mind.
+Recessed ceiling lights and wall lamps bring out the texture of the brick after dark. Planting beds along the front, with a tall feature tree against the white wall, soften the straight lines of the building.
+
+**Planning a house in Trivandrum?**
+
+Arcfinity can help with [3D elevation design\](/services/3d-elevation-design) and [house construction\](/services/house-construction). [Talk to our team\](/contact) about your plot, budget and ideas.
