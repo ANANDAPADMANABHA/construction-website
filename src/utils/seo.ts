@@ -60,7 +60,7 @@ export function localBusinessSchema() {
     email: c.email,
     telephone: c.phoneE164,
     image: absoluteUrl(site.defaultOgImage),
-    logo: absoluteUrl('/favicon.svg'),
+    logo: absoluteUrl('/logo.png'),
     priceRange: '₹₹',
     openingHoursSpecification: openingHours(),
     areaServed: site.serviceAreas.map((a) => ({
@@ -106,7 +106,7 @@ export function organizationSchema() {
     name: site.name,
     legalName: site.legalName,
     url: canonical('/'),
-    logo: absoluteUrl('/favicon.svg'),
+    logo: absoluteUrl('/logo.png'),
     description: site.shortDescription,
     email: site.contact.email,
     telephone: site.contact.phoneE164,

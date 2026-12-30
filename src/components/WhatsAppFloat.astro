@@ -2,7 +2,7 @@
 /**
  * Floating WhatsApp button (bottom-right), with a subtle pulsing halo.
  * Pure CSS animation — no JavaScript, no third-party widget, so it costs
- * nothing at load. Shown on desktop/tablet; on small screens the sticky bottom
+ * nothing at load. Shown on desktop (≥1040px); below that the sticky bottom
  * action bar already provides a prominent WhatsApp button, so this is hidden
  * there to avoid clutter/overlap.
  */
@@ -89,7 +89,7 @@ import Icon from './Icon.astro';
     transform: translateY(-50%) translateX(0);
   }
 
-  @media (min-width: 760px) {
+  @media (min-width: 1040px) {
     .wa-float { display: inline-flex; }
   }
 

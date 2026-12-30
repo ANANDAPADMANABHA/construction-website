@@ -1,43 +1,33 @@
 ---
 /**
- * Arcfinity logo. Inline SVG wordmark — the mark fuses an architectural arc
- * with an infinity loop. Uses currentColor so it inherits light/dark context.
- * `variant="mark"` renders only the symbol.
+ * Arcfinity logo: the hand-drawn "A" / infinity mark and the serif wordmark.
+ * Shapes live in src/data/logo.json and are defined by LogoSprite.astro.
+ * `variant="full"` sets them side by side; `variant="stacked"` is the original
+ * lockup with the wordmark under the mark. Colour comes from --logo-color.
  */
+import logo from '../data/logo.json';
+
 interface Props {
-  variant?: 'full' | 'mark';
+  variant?: 'full' | 'stacked';
   class?: string;
 }
 const { variant = 'full', class: className = '' } = Astro.props;
+const box = (s: { width: number; height: number }) => `0 0 ${s.width} ${s.height}`;
 ---
-{
-  variant === 'mark' ? (
-    <svg class={`logo-mark ${className}`} width="34" height="28" viewBox="0 0 34 28" fill="none" role="img" aria-label="Arcfinity">
-      <path d="M2 24C2 12 8.5 4 17 4s15 8 15 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-      <path d="M9 24c0-6 3.6-10 8-10s8 4 8 10" stroke="var(--clay)" stroke-width="2.4" stroke-linecap="round"/>
-    </svg>
-  ) : (
-    <span class={`logo ${className}`}>
-      <svg class="logo__mark" width="30" height="26" viewBox="0 0 34 28" fill="none" aria-hidden="true">
-        <path d="M2 24C2 12 8.5 4 17 4s15 8 15 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M9 24c0-6 3.6-10 8-10s8 4 8 10" stroke="var(--clay)" stroke-width="2.4" stroke-linecap="round"/>
-      </svg>
-      <span class="logo__word">Arc<span class="logo__word-accent">finity</span></span>
-    </span>
-  )
-}
+<span class={`logo logo--${variant} ${className}`}>
+  <svg class="logo__mark" viewBox={box(logo.mark)} aria-hidden="true"><use href="#logo-mark" /></svg>
+  <svg class="logo__word" viewBox={box(logo.word)} aria-hidden="true"><use href="#logo-word" /></svg>
+</span>
 
 <style>
-  .logo { display: inline-flex; align-items: center; gap: 0.55rem; }
-  .logo__mark { flex: none; }
-  .logo__word {
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-size: 1.4rem;
-    letter-spacing: -0.03em;
-    color: currentColor;
-    line-height: 1;
-  }
-  .logo__word-accent { color: var(--clay); }
-  .logo-mark { display: block; }
+  .logo { display: inline-flex; align-items: center; color: var(--logo-color); }
+  .logo svg { flex: none; display: block; width: auto; }
+
+  .logo--full { gap: 0.7rem; }
+  .logo--full .logo__mark { height: 2.5rem; }
+  .logo--full .logo__word { height: 0.95rem; }
+
+  .logo--stacked { flex-direction: column; gap: 1.15rem; }
+  .logo--stacked .logo__mark { height: 5.2rem; }
+  .logo--stacked .logo__word { height: 0.82rem; }
 </style>

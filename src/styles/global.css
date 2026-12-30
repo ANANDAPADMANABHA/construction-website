@@ -24,6 +24,7 @@
   --clay: #b4552d;         /* primary accent — laterite / terracotta        */
   --clay-deep: #97431f;    /* accent hover                                  */
   --clay-tint: #f4e7df;    /* accent wash                                   */
+  --logo-color: #a05a32;   /* logo terracotta, sampled from the brand artwork */
   --brass: #a68a4b;        /* secondary accent — restrained metallic        */
   --white: #ffffff;
   --focus: #1f6feb;        /* accessible focus ring                        */
@@ -189,6 +190,7 @@ hr {
 .section--dark {
   background: var(--ink);
   color: var(--on-dark);
+  --logo-color: #d08a5f; /* lighter terracotta, legible on ink */
 }
 .section--dark h1,
 .section--dark h2,

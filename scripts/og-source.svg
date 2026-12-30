@@ -18,13 +18,8 @@
   </g>
   <!-- arc glow -->
   <circle cx="1050" cy="60" r="360" fill="#b4552d" fill-opacity="0.14"/>
-  <!-- mark -->
-  <g transform="translate(96,150)">
-    <path d="M0 96C0 42 22 8 60 8s60 34 60 96" fill="none" stroke="#faf8f5" stroke-width="9" stroke-linecap="round"/>
-    <path d="M26 96c0-27 15-44 34-44s34 17 34 44" fill="none" stroke="#b4552d" stroke-width="9" stroke-linecap="round"/>
-  </g>
-  <!-- wordmark -->
-  <text x="230" y="248" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#faf8f5">Arc<tspan fill="#b4552d">finity</tspan></text>
+  <!-- logo: inserted by gen-assets.mjs -->
+  <!-- LOGO -->
   <!-- headline -->
   <text x="96" y="410" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-2" fill="#faf8f5">Building Homes.</text>
   <text x="96" y="500" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-2" fill="#faf8f5">Shaping Possibilities.</text>

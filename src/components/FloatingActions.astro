@@ -2,7 +2,7 @@
 /**
  * Sticky mobile action bar: click-to-call + WhatsApp.
  * Pure links (no third-party widget) so it costs ~0 to performance.
- * Hidden on ≥960px where the header CTAs are visible.
+ * Hidden on ≥1040px where the header CTAs are visible.
  */
 import { site, links } from '../config/site';
 import Icon from './Icon.astro';
@@ -62,10 +62,10 @@ import Icon from './Icon.astro';
   .fa-btn:active { background: var(--ink-soft); }
 
   /* Keep page content clear of the bar on mobile */
-  @media (max-width: 959px) {
+  @media (max-width: 1039px) {
     :global(body) { padding-bottom: 3.5rem; }
   }
-  @media (min-width: 960px) {
+  @media (min-width: 1040px) {
     .floating-actions { display: none; }
   }
 </style>

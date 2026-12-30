@@ -30,10 +30,7 @@ const shapes = variants[(seed - 1) % variants.length];
     <g class="ph__fill" set:html={shapes} />
   </svg>
   <span class="ph__mark" aria-hidden="true">
-    <svg width="26" height="22" viewBox="0 0 34 28" fill="none">
-      <path d="M2 24C2 12 8.5 4 17 4s15 8 15 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-      <path d="M9 24c0-6 3.6-10 8-10s8 4 8 10" stroke="var(--clay)" stroke-width="2.4" stroke-linecap="round"/>
-    </svg>
+    <svg><use href="#logo-mark" /></svg>
   </span>
 </div>
 
@@ -49,5 +46,5 @@ const shapes = variants[(seed - 1) % variants.length];
   .ph svg { position: absolute; inset: 0; width: 100%; height: 100%; }
   .ph__ink { color: rgba(22, 24, 29, 0.28); }
   .ph__fill :global(rect), .ph__fill :global(path[fill]:not([fill='none'])) { fill: rgba(22, 24, 29, 0.05); }
-  .ph__mark { position: absolute; right: 0.75rem; bottom: 0.6rem; color: rgba(22,24,29,0.5); }
+  .ph__mark { position: absolute; right: 0.75rem; bottom: 0.6rem; width: 2rem; height: 1.85rem; color: var(--logo-color); }
 </style>

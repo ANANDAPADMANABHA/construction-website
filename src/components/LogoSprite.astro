@@ -1,0 +1,15 @@
+---
+/**
+ * Defines the logo shapes once per page. Logo.astro and Placeholder.astro
+ * reference them with <use>, so the path data is not repeated.
+ */
+import logo from '../data/logo.json';
+---
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="logo-mark" viewBox={`0 0 ${logo.mark.width} ${logo.mark.height}`}>
+    <path fill="currentColor" fill-rule="evenodd" d={logo.mark.path} />
+  </symbol>
+  <symbol id="logo-word" viewBox={`0 0 ${logo.word.width} ${logo.word.height}`}>
+    <path fill="currentColor" fill-rule="evenodd" d={logo.word.path} />
+  </symbol>
+</svg>
