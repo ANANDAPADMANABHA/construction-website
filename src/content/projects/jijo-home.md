@@ -10,16 +10,16 @@ services:
 status: Completed
 completedDate: ''
 images:
-  - src: /images/uploads/jijo-home-front-elevation.webp
+  - src: /images/uploads/arcfinity-modern-house-elevation-kerala-front-elevation.webp
     type: 3D exterior
     alt: Front elevation of a modern two-storey Kerala house with grey textured cladding, timber windows and planted balconies
-  - src: /images/uploads/jijo-home-entrance-side-view.webp
+  - src: /images/uploads/arcfinity-modern-house-elevation-kerala-entrance-side-view.webp
     type: 3D exterior
     alt: 3D view of the entrance side showing the pillared porch, granite-look steps and first-floor terrace
-  - src: /images/uploads/jijo-home-corner-view.webp
+  - src: /images/uploads/arcfinity-modern-house-elevation-kerala-corner-view.webp
     type: 3D exterior
     alt: Corner view showing the vertical cladding panel, blue-grey planter box and wide roof overhang
-  - src: /images/uploads/jijo-home-terrace-aerial-view.webp
+  - src: /images/uploads/arcfinity-modern-house-elevation-kerala-terrace-aerial-view.webp
     type: 3D exterior
     alt: Aerial view of the split-level terrace with timber-look flooring, metal railings and paved driveway
 featured: false

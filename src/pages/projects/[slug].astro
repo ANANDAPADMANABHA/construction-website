@@ -7,6 +7,7 @@ import ProjectCard from '../../components/ProjectCard.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import Icon from '../../components/Icon.astro';
 import { breadcrumbSchema } from '../../utils/seo';
+import { imageSize, isTall } from '../../utils/image';
 import { groupImages } from '../../config/imageTypes';
 
 export async function getStaticPaths() {
@@ -17,6 +18,9 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const d = entry.data;
 const { Content } = await render(entry);
+
+// A square/portrait cover is shown whole over a blurred copy instead of cropped.
+const heroTall = isTall(await imageSize(d.images[0]?.src));
 
 const all = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 const more = all.filter((p) => p.id !== entry.id && p.data.category === d.category).slice(0, 3);
@@ -58,7 +62,7 @@ const facts = [
         <p class="project-head__loc"><Icon name="pin" size={18} /> {d.location}</p>
       </header>
 
-      <div class="project-hero">
+      <div class:list={['project-hero', { 'is-tall': heroTall }]} style={heroTall ? `--cover:url("${d.images[0].src}")` : undefined}>
         {d.images.length > 0 ? (
           <img src={d.images[0].src} alt={d.images[0].alt} width="1200" height="750" loading="eager" fetchpriority="high" decoding="async" />
         ) : (
@@ -144,6 +148,9 @@ const facts = [
   .project-head__loc :global(svg) { color: var(--clay); }
   .project-hero { border-radius: var(--radius-lg); overflow: hidden; margin-bottom: 2.5rem; }
   .project-hero img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; }
+  .project-hero.is-tall { position: relative; }
+  .project-hero.is-tall::before { content: ''; position: absolute; inset: -2rem; background: var(--cover) center / cover; filter: blur(24px); }
+  .project-hero.is-tall img { position: relative; object-fit: contain; }
 
   .project-grid { display: grid; gap: 2.5rem; align-items: start; }
   .project-services { margin-top: 2rem; }

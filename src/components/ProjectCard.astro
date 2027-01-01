@@ -1,6 +1,7 @@
 ---
 import Placeholder from './Placeholder.astro';
 import Icon from './Icon.astro';
+import { imageSize, isTall } from '../utils/image';
 
 interface Props {
   slug: string;
@@ -15,9 +16,11 @@ interface Props {
   imageAlt?: string;
 }
 const { slug, title, category, location, area, status, seed = 1, image, imageAlt } = Astro.props;
+// Square/portrait covers are shown whole over a blurred copy instead of cropped.
+const tall = isTall(await imageSize(image));
 ---
 <a href={`/projects/${slug}`} class="project-card">
-  <div class="project-card__media">
+  <div class:list={['project-card__media', { 'is-tall': tall }]} style={tall ? `--cover:url("${image}")` : undefined}>
     {
       image ? (
         <img src={image} alt={imageAlt ?? `${title} — ${category} project in ${location}`}
@@ -42,6 +45,9 @@ const { slug, title, category, location, area, status, seed = 1, image, imageAlt
   .project-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-2); }
   .project-card__media { position: relative; }
   .project-card__media img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; }
+  .project-card__media.is-tall { overflow: hidden; }
+  .project-card__media.is-tall::before { content: ''; position: absolute; inset: -1.5rem; background: var(--cover) center / cover; filter: blur(16px); }
+  .project-card__media.is-tall img { position: relative; object-fit: contain; }
   .project-card__cat { position: absolute; top: 0.75rem; left: 0.75rem; }
   .project-card__status {
     position: absolute; top: 0.75rem; right: 0.75rem;
